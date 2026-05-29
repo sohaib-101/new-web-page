@@ -1,0 +1,103 @@
+body {
+    background: #000;
+    shadow: yellow,
+        0 0 5px yellow,
+        0 0 15px yellow,
+        0 0 30px yellow,
+        0 0 50px yellow;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.loading{
+    display: flex;
+    align-items: center;
+    margin-left: 1100px;
+    min-height: 100vh;
+}
+.loading{
+    position: relative;
+    display: flex;
+}
+.loading div{
+    position: absolute;
+    top: -280px;
+    width: 5px;
+    height: 41px;
+    transform: rotate(calc(var(--i) * 18deg));
+    transform-origin: 0 150px;
+}
+.loading div::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+   animation: animate 8s linear infinite;
+   animation-delay: calc(var(--i) * 0.1s);
+}
+@keyframes animate
+{
+    0%
+    {
+        background: #0f0;
+        box-shadow: 0 0 5px #0f0,
+        0 0 15px #0f0,
+        0 0 30px #0f0,
+        0 0 50px #0f0;
+        rotate: 0deg;
+    }
+    20%
+    {
+        background: #0f0;
+        box-shadow: 0 0 5px #0f0,
+        0 0 15px #0f0,
+        0 0 30px #0f0,
+        0 0 50px #0f0;
+        rotate: 0deg;
+    }
+    40%
+    {
+        background: #0f0;
+        box-shadow: 0 0 5px #0f0,
+        0 0 15px #0f0,
+        0 0 30px #0f0,
+        0 0 50px #0f0;
+        rotate: 50deg;
+        filter: hue-rotate(0deg);
+    }
+    80%
+    {
+        background: #0f0;
+        box-shadow: 0 0 5px #0f0,
+        0 0 15px #0f0,
+        0 0 30px #0f0,
+        0 0 50px #0f0;
+        rotate: 50deg;
+        filter: hue-rotate(360deg);
+
+    }
+     90%
+    {
+      shadow: none;
+      rotate: 90deg;
+    }
+    90.1%,100%
+    {
+      shadow: none;
+     background: transparent;
+    }
+}
+
+
+.ccc{
+    top: -500px;
+    margin: 15px;
+}
+.ddd{
+    margin-top: -198px;
+    margin: 1px;
+}
+
